@@ -1,0 +1,6 @@
+title: Daily Virtualization Brief
+description: Proxmox, VMware and OpenShift news, discussions and storage angle
+theme: minima
+exclude:
+  - BRIEF_SPEC.md
+  - README.md
