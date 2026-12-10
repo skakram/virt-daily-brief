@@ -10,6 +10,7 @@ Hacker News and security advisories.
 ## Briefs
 
 <!-- BRIEFS -->
+- [Thursday 10 December 2026](briefs/2026-12-10.html): Broadcom Q4: VMware software +28% but no VCF adoption numbers; Horizon 8 on OpenShift Virtualization hits limited availability
 - [Wednesday 9 December 2026](briefs/2026-12-09.html): Reports of Broadcom gating VMware KBs behind login; Nutanix Element's array list skips Hitachi and FC
 - [Tuesday 8 December 2026](briefs/2026-12-08.html): Unpatched KubeMacPool DoS in OpenShift Virtualization; Veeam v13.2 deepens OpenShift VM backup
 - [Monday 7 December 2026](briefs/2026-12-07.html): VMware sues Rimini Street; Proxmox VE 9.3 goes all-in on SAN
