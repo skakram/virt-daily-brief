@@ -10,6 +10,7 @@ Hacker News and security advisories.
 ## Briefs
 
 <!-- BRIEFS -->
+- [Saturday 12 December 2026](briefs/2026-12-12.html): MTV 5 GA brings production Hyper-V migration to OpenShift Virtualization; Broadcom confirms VMware KB now needs entitlement login
 - [Friday 11 December 2026](briefs/2026-12-11.html): Rubrik Virtual Vault launches for VMware/AHV only; PegaProx brings a vCenter-style console to Proxmox
 - [Thursday 10 December 2026](briefs/2026-12-10.html): Broadcom Q4: VMware software +28% but no VCF adoption numbers; Horizon 8 on OpenShift Virtualization hits limited availability
 - [Wednesday 9 December 2026](briefs/2026-12-09.html): Reports of Broadcom gating VMware KBs behind login; Nutanix Element's array list skips Hitachi and FC
