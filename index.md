@@ -10,6 +10,7 @@ Hacker News and security advisories.
 ## Briefs
 
 <!-- BRIEFS -->
+- [Monday 14 December 2026](briefs/2026-12-14.html): Eight Proxmox PSAs on 10 Dec (LXC root escalation, world-readable corosync key) that earlier briefs missed; Important OpenShift z-streams for 4.12–4.22
 - [Sunday 13 December 2026](briefs/2026-12-13.html): Proxmox 9.3.1 regression thread: users roll back to 9.2.x, no staff fix yet; Nutanix and Telekom go GA with sovereign hybrid IT
 - [Saturday 12 December 2026](briefs/2026-12-12.html): MTV 5 GA brings production Hyper-V migration to OpenShift Virtualization; Broadcom confirms VMware KB now needs entitlement login
 - [Friday 11 December 2026](briefs/2026-12-11.html): Rubrik Virtual Vault launches for VMware/AHV only; PegaProx brings a vCenter-style console to Proxmox
