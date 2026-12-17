@@ -10,6 +10,7 @@ Hacker News and security advisories.
 ## Briefs
 
 <!-- BRIEFS -->
+- [Thursday 17 December 2026](briefs/2026-12-17.html): "Use-After-Rebirth" kernel root exploits public, reaching Proxmox and RHEL hosts; Red Hat SQL Server numbers for OpenShift Virtualization show Ceph replication cost; Kasten 9.0.13 KubeVirt backup fixes
 - [Wednesday 16 December 2026](briefs/2026-12-16.html): CISA adds vCenter CVE-2026-123903 to KEV after attacker steals SSO signing key; Red Hat Windows virtio-blk fix for OpenShift Virtualization; Hitachi Vantara expands Hammerspace deal
 - [Tuesday 15 December 2026](briefs/2026-12-15.html): Missed RHSB-2026-022: OLMv0 privilege escalation (CVSS 9.9) reaches OpenShift Virtualization SSP and MTV; critical NooBaa auth bypass in ODF; Talos Hypervisor RC
 - [Monday 14 December 2026](briefs/2026-12-14.html): Eight Proxmox PSAs on 10 Dec (LXC root escalation, world-readable corosync key) that earlier briefs missed; Important OpenShift z-streams for 4.12–4.22
