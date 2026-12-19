@@ -10,6 +10,7 @@ Hacker News and security advisories.
 ## Briefs
 
 <!-- BRIEFS -->
+- [Saturday 19 December 2026](briefs/2026-12-19.html): Broadcom 10-K: VMware software revenue up 17%, most new contracts now non-cancellable; Red Hat fixes one of two Use-After-Rebirth kernel CVEs in RHEL 9; VirtualBox development appears abandoned
 - [Friday 18 December 2026](briefs/2026-12-18.html): VMSA-2026-0012 fixes ESX guest-to-host escape and three vCenter bugs, no vCenter 9.0 fix yet; Kubernetes GC token leak (CVE-2026-126533) hits vSphere Supervisor and OpenShift; Hitachi Vantara a GigaOm Leader for AI storage
 - [Thursday 17 December 2026](briefs/2026-12-17.html): "Use-After-Rebirth" kernel root exploits public, reaching Proxmox and RHEL hosts; Red Hat SQL Server numbers for OpenShift Virtualization show Ceph replication cost; Kasten 9.0.13 KubeVirt backup fixes
 - [Wednesday 16 December 2026](briefs/2026-12-16.html): CISA adds vCenter CVE-2026-123903 to KEV after attacker steals SSO signing key; Red Hat Windows virtio-blk fix for OpenShift Virtualization; Hitachi Vantara expands Hammerspace deal
